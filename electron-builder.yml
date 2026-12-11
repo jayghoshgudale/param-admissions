@@ -1,0 +1,25 @@
+appId: com.paramcomputers.admissions
+productName: Param Computers Admissions
+copyright: Copyright (c) 2026 Param Computers
+
+directories:
+  output: dist-installer
+  buildResources: build
+
+files:
+  - "dist/**/*"
+  - "electron/**/*"
+  - "build/**/*"
+  - "package.json"
+
+win:
+  target: nsis
+  icon: build/icon.ico
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Param Computers Admissions
+  deleteAppDataOnUninstall: false

@@ -1,0 +1,68 @@
+================================================================================
+PARAM COMPUTERS ADMISSIONS & EXAM PLATFORM - TOOLS & LANGUAGES SUMMARY
+================================================================================
+
+--------------------------------------------------------------------------------
+LANGUAGES USED
+--------------------------------------------------------------------------------
+1. TypeScript:
+   Used for writing type-safe client-side logic, component interfaces, and data models across both admin and student applications.
+
+2. JavaScript:
+   Used for configuration scripts, Electron main process execution, and serverless Edge Function handler logic.
+
+3. HTML5:
+   Used for defining the semantic structure and layout elements of the user interface.
+
+4. CSS3 / Vanilla CSS:
+   Used for defining core design system CSS variables, custom scrollbars, animations, and typography styles.
+
+5. SQL (PL/pgSQL):
+   Used for creating database tables, Row Level Security (RLS) policies, and stored procedure functions inside Supabase PostgreSQL.
+
+6. JSON:
+   Used for application configuration files, package dependencies, API payloads, and local database backup exports.
+
+7. Markdown:
+   Used for authoring project documentation, architecture specifications, design systems, and memory logs.
+
+
+--------------------------------------------------------------------------------
+TOOLS, FRAMEWORKS & LIBRARIES USED
+--------------------------------------------------------------------------------
+1. Electron:
+   Used for packaging the React web application into a native desktop application for single-PC lab environments.
+
+2. React:
+   Used for building a fast, component-driven user interface for both the Admin Admissions portal and Student Exam client.
+
+3. Vite:
+   Used as the modern build tool and dev server providing instant hot module replacement and optimized production bundling.
+
+4. Supabase (PostgreSQL, Auth & Storage):
+   Used as the complete backend-as-a-service providing real-time data persistence, authentication, and secure document storage.
+
+5. Supabase Edge Functions (Deno):
+   Used for executing serverless, sandboxed programming submission evaluations without exposing API credentials to the client.
+
+6. Tailwind CSS:
+   Used as the utility-first CSS framework for rapid UI development adhering strictly to the institute design tokens.
+
+7. Monaco Editor (@monaco-editor/react):
+   Used for embedding a full-featured VS Code-style code editor inside the student programming exam interface.
+
+8. Judge0 API:
+   Used as the sandboxed code execution engine for compiling, running, and grading programming test cases in real time.
+
+9. pdf-lib:
+   Used for generating official, compact PDF payment receipts directly on the client side for printing and downloading.
+
+10. electron-builder (NSIS):
+    Used for compiling and packaging the desktop application into a standalone Windows installer setup (.exe).
+
+11. PostCSS & Autoprefixer:
+    Used for processing CSS rules and ensuring cross-platform browser compatibility for styling.
+
+12. Material Symbols & Lucide Icons:
+    Used for rendering clean, standardized visual iconography throughout the application navigation and dashboards.
+================================================================================

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ExamFocus - Typing Test</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#3c475a",
+                        "surface-container-highest": "#e0e3e5",
+                        "surface-container": "#eceef0",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e6e8ea",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "secondary-fixed": "#d8e3fb",
+                        "on-tertiary-fixed": "#351000",
+                        "on-surface-variant": "#464555",
+                        "tertiary-fixed": "#ffdbcc",
+                        "surface-tint": "#4d44e3",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#c7c4d8",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#191c1e",
+                        "secondary": "#545f73",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-primary-container": "#dad7ff",
+                        "tertiary": "#7e3000",
+                        "on-secondary-fixed": "#111c2d",
+                        "on-secondary-container": "#586377",
+                        "surface": "#f7f9fb",
+                        "on-tertiary-container": "#ffd2be",
+                        "inverse-primary": "#c3c0ff",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#bcc7de",
+                        "inverse-surface": "#2d3133",
+                        "surface-bright": "#f7f9fb",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "tertiary-container": "#a44100",
+                        "on-background": "#191c1e",
+                        "inverse-on-surface": "#eff1f3",
+                        "surface-container-low": "#f2f4f6",
+                        "secondary-container": "#d5e0f8",
+                        "primary-container": "#4f46e5",
+                        "on-primary-fixed": "#0f0069",
+                        "outline": "#777587",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#e2dfff",
+                        "on-secondary": "#ffffff",
+                        "primary": "#3525cd",
+                        "surface-variant": "#e0e3e5",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#d8dadc",
+                        "background": "#f7f9fb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sidebar-width": "260px",
+                        "grid-gutter": "24px",
+                        "container-padding": "32px",
+                        "table-cell-padding": "12px 16px",
+                        "stack-gap": "16px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "title-sm": ["Inter"],
+                        "data-mono": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["30px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "title-sm": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "data-mono": ["13px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Custom scrollbar for text areas */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: theme('colors.surface-container-low');
+        }
+        ::-webkit-scrollbar-thumb {
+            background: theme('colors.outline-variant');
+            border-radius: theme('borderRadius.full');
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: theme('colors.outline');
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md h-screen flex flex-col overflow-hidden">
+<!-- TopAppBar JSON Component -->
+<header class="bg-background dark:bg-background fixed top-0 w-full flat no shadows border-b border-surface-container-high z-10">
+<div class="flex justify-center items-center h-20 px-inline-padding px-6 lg:px-8 max-w-[1440px] mx-auto w-full">
+<div class="flex items-center flex-1">
+<img alt="ExamFocus Logo" class="h-8 w-8 rounded mr-3 object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1WoalmQjEG2ddAN5j0YWIFwREdiV7vZW1HJX9XvFtQBP8LyWRfUYbvPd0JVze4BFKHrdt6Qhh_A9UaCGbwPjB7WBcitcdcbjq1y-v3x5iy7gY9CqXZPgKwpf7oCVEeSf8-n7KnKr8uLcELFu78t_PQ0WEf19VoiXgtIXkbH37A_DSdc5_PFHfEEB-J2mmCzZiFKF9v-jPtP_EpfzuoJuo1O0niDnm-5Fin9Hh9mkEX_xU33j9vxJglIRgEq"/>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary">ExamFocus</span>
+<div class="h-4 w-px bg-surface-container-highest mx-4"></div>
+<span class="font-title-sm text-title-sm text-on-surface-variant">Typing Test — English</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2 bg-surface-container-lowest border border-surface-container-high rounded px-4 py-2 shadow-[0_1px_2px_rgba(0,0,0,0.05)]">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 0;">timer</span>
+<span class="font-data-mono text-data-mono text-primary font-medium tracking-wider" id="timer">10:00</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 mt-20 p-6 lg:p-8 flex flex-col max-w-[1440px] mx-auto w-full h-[calc(100vh-80px)]">
+<!-- Split Screen Panels -->
+<div class="flex-1 flex flex-col md:flex-row gap-6 min-h-0">
+<!-- Left Panel: Input Area -->
+<div class="flex-1 flex flex-col bg-surface-container-lowest border border-surface-container-high rounded-lg shadow-[0_1px_2px_rgba(0,0,0,0.05)] overflow-hidden">
+<div class="bg-surface-container-low px-4 py-3 border-b border-surface-container-high">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Your Typing Area</span>
+</div>
+<div class="flex-1 p-4">
+<textarea class="w-full h-full resize-none border-none focus:ring-0 p-0 font-data-mono text-data-mono text-on-background bg-transparent" placeholder="Start typing here..."></textarea>
+</div>
+</div>
+<!-- Right Panel: Reference Passage -->
+<div class="flex-1 flex flex-col bg-surface-container-lowest border border-surface-container-high rounded-lg shadow-[0_1px_2px_rgba(0,0,0,0.05)] overflow-hidden">
+<div class="bg-surface-container-low px-4 py-3 border-b border-surface-container-high">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Reference Passage</span>
+</div>
+<div class="flex-1 p-4 overflow-y-auto">
+<div class="font-data-mono text-data-mono text-on-surface-variant leading-relaxed select-none">
+                        The history of computer science began long before our modern discipline of computer science, usually appearing in forms like mathematics or physics. Developments in previous centuries alluded to the discipline that we now know as computer science. This progression, from mechanical inventions and mathematical theories towards modern computer concepts and machines, formed a major academic field and the basis of a massive worldwide industry. The earliest known tool for use in computation was the abacus, and it was thought to have been invented in Babylon circa 2400 BCE. Its original style of usage was by lines drawn in sand with pebbles. Abaci, of a more modern design, are still used as calculation tools today. This was the first known calculation aid—preceding Greek methods by 2,000 years.
+                        <br/><br/>
+                        In 1820, Thomas de Colmar launched the mechanical calculator industry when he released his simplified arithmometer, which was the first calculating machine strong enough and reliable enough to be used daily in an office environment. Charles Babbage started the design of the first automatic mechanical calculator, his Difference Engine, in 1822, which eventually gave him the idea of the first programmable mechanical calculator, his Analytical Engine. He started developing this machine in 1834, and "in less than two years, he had sketched out many of the salient features of the modern computer." A crucial step was the adoption of a punched card system derived from the Jacquard loom making it infinitely programmable.
+                    </div>
+</div>
+</div>
+</div>
+<!-- Stats and Actions Footer -->
+<div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4 bg-surface-container-lowest border border-surface-container-high p-4 rounded-lg shadow-[0_1px_2px_rgba(0,0,0,0.05)] shrink-0">
+<div class="flex items-center gap-8">
+<!-- WPM Stat -->
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-1">Gross Speed</span>
+<div class="flex items-baseline gap-1">
+<span class="font-display-lg text-display-lg text-on-background">42</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">WPM</span>
+</div>
+</div>
+<div class="w-px h-10 bg-surface-container-highest"></div>
+<!-- Accuracy Stat -->
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-1">Accuracy</span>
+<div class="flex items-baseline gap-1">
+<span class="font-display-lg text-display-lg text-on-background">98.5</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">%</span>
+</div>
+</div>
+<div class="w-px h-10 bg-surface-container-highest hidden sm:block"></div>
+<!-- Progress Stat -->
+<div class="flex flex-col hidden sm:flex">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-1">Progress</span>
+<div class="flex items-center gap-2">
+<div class="w-24 h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[45%] rounded-full"></div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">45%</span>
+</div>
+</div>
+</div>
+<button class="bg-primary-container text-on-primary font-title-sm text-title-sm px-6 py-2 rounded-lg hover:opacity-90 transition-opacity flex items-center gap-2 h-10 whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+                Submit Test
+            </button>
+</div>
+</main>
+<script>
+        // Simple timer logic for demonstration
+        let timeLeft = 600; // 10 minutes
+        const timerDisplay = document.getElementById('timer');
+        
+        setInterval(() => {
+            if(timeLeft > 0) {
+                timeLeft--;
+                const minutes = Math.floor(timeLeft / 60);
+                const seconds = timeLeft % 60;
+                timerDisplay.textContent = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            }
+        }, 1000);
+    </script>
+</body></html>

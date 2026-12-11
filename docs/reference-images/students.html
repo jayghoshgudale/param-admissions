@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Param Computers - Students</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "on-tertiary-fixed-variant": "#7b2f00",
+                            "tertiary-fixed": "#ffdbcc",
+                            "outline": "#777587",
+                            "tertiary": "#7e3000",
+                            "surface-variant": "#e0e3e5",
+                            "on-error-container": "#93000a",
+                            "error-container": "#ffdad6",
+                            "surface-container-high": "#e6e8ea",
+                            "on-error": "#ffffff",
+                            "secondary": "#545f73",
+                            "tertiary-container": "#a44100",
+                            "on-tertiary": "#ffffff",
+                            "inverse-surface": "#2d3133",
+                            "on-secondary-fixed-variant": "#3c475a",
+                            "on-tertiary-fixed": "#351000",
+                            "surface-container-lowest": "#ffffff",
+                            "primary-fixed": "#e2dfff",
+                            "surface": "#f7f9fb",
+                            "inverse-primary": "#c3c0ff",
+                            "background": "#f7f9fb",
+                            "outline-variant": "#c7c4d8",
+                            "surface-tint": "#4d44e3",
+                            "on-surface-variant": "#464555",
+                            "on-primary-fixed-variant": "#3323cc",
+                            "on-surface": "#191c1e",
+                            "secondary-fixed": "#d8e3fb",
+                            "on-secondary": "#ffffff",
+                            "surface-container": "#eceef0",
+                            "primary-fixed-dim": "#c3c0ff",
+                            "on-primary": "#ffffff",
+                            "surface-container-highest": "#e0e3e5",
+                            "tertiary-fixed-dim": "#ffb695",
+                            "on-background": "#191c1e",
+                            "surface-bright": "#f7f9fb",
+                            "primary-container": "#4f46e5",
+                            "surface-dim": "#d8dadc",
+                            "primary": "#3525cd",
+                            "on-secondary-container": "#586377",
+                            "error": "#ba1a1a",
+                            "surface-container-low": "#f2f4f6",
+                            "inverse-on-surface": "#eff1f3",
+                            "secondary-container": "#d5e0f8",
+                            "on-primary-container": "#dad7ff",
+                            "on-tertiary-container": "#ffd2be",
+                            "on-primary-fixed": "#0f0069",
+                            "secondary-fixed-dim": "#bcc7de",
+                            "on-secondary-fixed": "#111c2d"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "sidebar-width": "260px",
+                            "container-padding": "32px",
+                            "grid-gutter": "24px",
+                            "stack-gap": "16px",
+                            "table-cell-padding": "12px 16px"
+                    },
+                    "fontFamily": {
+                            "display-lg": ["Inter"],
+                            "body-sm": ["Inter"],
+                            "label-caps": ["Inter"],
+                            "title-sm": ["Inter"],
+                            "body-md": ["Inter"],
+                            "headline-md": ["Inter"],
+                            "data-mono": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                            "display-lg": ["30px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                            "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                            "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                            "title-sm": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                            "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                            "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                            "data-mono": ["13px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md h-screen flex overflow-hidden">
+<!-- SideNavBar -->
+<nav class="w-[sidebar-width] h-screen fixed left-0 top-0 border-r border-outline-variant bg-surface-container-lowest flex flex-col h-full py-6 px-4 gap-1 z-50">
+<div class="px-2 mb-8">
+<h1 class="font-headline-md text-headline-md text-on-surface">Param Computers</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Admissions Portal</p>
+</div>
+<div class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-title-sm text-title-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">person_add</span>
+<span class="font-title-sm text-title-sm">New Admission</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded bg-surface-container-highest text-primary font-title-sm text-title-sm border-l-4 border-primary" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span>Students</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">school</span>
+<span class="font-title-sm text-title-sm">Courses</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">layers</span>
+<span class="font-title-sm text-title-sm">Batches</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-title-sm text-title-sm">Payments</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-title-sm text-title-sm">Reports</span>
+</a>
+</div>
+<div class="mt-auto">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-title-sm text-title-sm">Admin Profile</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-1 ml-[sidebar-width] flex flex-col h-screen overflow-hidden">
+<!-- TopAppBar -->
+<header class="h-16 sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant flex items-center justify-between px-container-padding w-full shrink-0">
+<div class="flex items-center">
+<span class="font-headline-md text-headline-md font-semibold text-on-surface">Students</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<img alt="Admin User" class="w-8 h-8 rounded-full bg-surface-variant object-cover border border-outline-variant" data-alt="A small circular avatar placeholder image for the admin user profile in the top right corner. The style is modern, minimalist, and high-quality, fitting a clean SaaS interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfa__9_sSolYMGNIAZQgZB1SYxCsjDIc97L4j-J-WOMC38glWKYbuza8vDvLVwGZP7fkOffxNiSWNfjFKi-5A-WZxPG9BO4fztX3iGwslHM-Y62dFJg6rOVWadX3nujKTQzhjvm7PUz3QxCp9CO9O6Sg-4K-MDiuQm5inkPDyV9tkBSlWw6K9GMYIyD1E8mVKmX40H7gL3o9wvPzSWjXzkEGu0Rsau2_LnuZlkjF-FWQjf5_1unW1Z3Q"/>
+</div>
+</header>
+<!-- Page Content -->
+<main class="flex-1 overflow-y-auto bg-background p-container-padding">
+<div class="max-w-[1440px] mx-auto flex flex-col gap-stack-gap">
+<!-- Action Bar -->
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+<h2 class="font-display-lg text-display-lg text-on-surface hidden">Students List</h2>
+<div class="flex flex-1 w-full gap-4 items-center">
+<!-- Search -->
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm">search</span>
+<input class="w-full pl-9 pr-4 py-2 border border-outline-variant rounded bg-surface-container-lowest text-on-surface focus:ring-2 focus:ring-primary focus:border-primary font-body-md text-body-md h-9" placeholder="Search by name or phone..." type="text"/>
+</div>
+<!-- Filters -->
+<div class="flex gap-2">
+<select class="border border-outline-variant rounded bg-surface-container-lowest text-on-surface py-1.5 px-3 font-body-md text-body-md h-9 focus:ring-2 focus:ring-primary focus:border-primary">
+<option>Course</option>
+<option>Tally Prime</option>
+<option>Web Development</option>
+</select>
+<select class="border border-outline-variant rounded bg-surface-container-lowest text-on-surface py-1.5 px-3 font-body-md text-body-md h-9 focus:ring-2 focus:ring-primary focus:border-primary">
+<option>Batch</option>
+<option>Morning</option>
+<option>Evening</option>
+</select>
+<select class="border border-outline-variant rounded bg-surface-container-lowest text-on-surface py-1.5 px-3 font-body-md text-body-md h-9 focus:ring-2 focus:ring-primary focus:border-primary">
+<option>Payment Status</option>
+<option>Paid</option>
+<option>Pending</option>
+</select>
+</div>
+</div>
+<button class="bg-primary-container text-on-primary h-9 px-4 rounded font-title-sm text-title-sm hover:bg-primary transition-colors whitespace-nowrap flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                        New Admission
+                    </button>
+</div>
+<!-- Data Table Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg flex flex-col shadow-sm">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant">
+<th class="p-table-cell-padding font-label-caps text-label-caps text-on-surface-variant uppercase w-12 text-center">Photo</th>
+<th class="p-table-cell-padding font-label-caps text-label-caps text-on-surface-variant uppercase">Name</th>
+<th class="p-table-cell-padding font-label-caps text-label-caps text-on-surface-variant uppercase">Admission No.</th>
+<th class="p-table-cell-padding font-label-caps text-label-caps text-on-surface-variant uppercase">Course</th>
+<th class="p-table-cell-padding font-label-caps text-label-caps text-on-surface-variant uppercase">Batch</th>
+<th class="p-table-cell-padding font-label-caps text-label-caps text-on-surface-variant uppercase">Payment Status</th>
+<th class="p-table-cell-padding font-label-caps text-label-caps text-on-surface-variant uppercase">Enrolled Date</th>
+<th class="p-table-cell-padding font-label-caps text-label-caps text-on-surface-variant uppercase text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-body-sm">
+<!-- Row 1 -->
+<tr class="border-b border-outline-variant hover:bg-surface-bright transition-colors group">
+<td class="p-table-cell-padding text-center">
+<img class="w-8 h-8 rounded-full inline-block object-cover bg-surface-variant" data-alt="A small generic avatar profile photo for a student named Aarav Sharma. A clear, professional headshot on a neutral background, suitable for a school administration system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-wIE3hhUAebKBamSwQkiJze-r3NpZxnO3nqOsgcoaYBySbDFvzGOGMH3ik-xYIBH7zwRMMokVqG6fp48NxzheK1guIWCMe7skpmE7KM6Hx0YGkr-hy-Bp9S1XrD9DdSEOMpcuBzIUhiaIoUIhWvRYPCmm3b0I1aNJJoDLBqv4St3dk3BPwAP4bN4t22GhZWG2SM8I_L-Wm51xGzbjyHIApM0VfkL3abJkBGJPLhkZliNj7F5yYA6-Zw"/>
+</td>
+<td class="p-table-cell-padding font-title-sm text-primary">Aarav Sharma</td>
+<td class="p-table-cell-padding font-data-mono text-on-surface-variant">ADM-2023-001</td>
+<td class="p-table-cell-padding text-on-surface">Tally Prime</td>
+<td class="p-table-cell-padding text-on-surface">Morning (9 AM)</td>
+<td class="p-table-cell-padding">
+<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-caps text-label-caps">Paid</span>
+</td>
+<td class="p-table-cell-padding text-on-surface-variant">10 Oct 2023</td>
+<td class="p-table-cell-padding text-right space-x-1">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="border-b border-outline-variant hover:bg-surface-bright transition-colors group">
+<td class="p-table-cell-padding text-center">
+<img class="w-8 h-8 rounded-full inline-block object-cover bg-surface-variant" data-alt="A small generic avatar profile photo for a student named Ananya Iyer. A clear, professional headshot on a neutral background, suitable for a school administration system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2cvsWYXgmUB7HTOB56qllflLzWqAvl5W76rYmn8J9siOC73hktmWogT3gOzfo4OsxzdGjK0AmHfLgNtGmueSLMaBtoSdGeMgEQJ_YBZNFD5qbs3ng06IlTFCPbHfoYP1pVd5ZIZgVjz2BOpkl1FAqKn1p5z-3kCrOwFqtk5Bgxsq89YtFeOBKlw5i0TPr-we24BbCb3LhyXhy7KfLxBVTix0d5-AJJaihV0-jiguX61Ec22kPvOWo0g"/>
+</td>
+<td class="p-table-cell-padding font-title-sm text-primary">Ananya Iyer</td>
+<td class="p-table-cell-padding font-data-mono text-on-surface-variant">ADM-2023-002</td>
+<td class="p-table-cell-padding text-on-surface">Web Development</td>
+<td class="p-table-cell-padding text-on-surface">Evening (6 PM)</td>
+<td class="p-table-cell-padding">
+<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-label-caps text-label-caps">Pending</span>
+</td>
+<td class="p-table-cell-padding text-on-surface-variant">12 Oct 2023</td>
+<td class="p-table-cell-padding text-right space-x-1">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="border-b border-outline-variant hover:bg-surface-bright transition-colors group">
+<td class="p-table-cell-padding text-center">
+<img class="w-8 h-8 rounded-full inline-block object-cover bg-surface-variant" data-alt="A small generic avatar profile photo for a student named Ishaan Gupta. A clear, professional headshot on a neutral background, suitable for a school administration system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTr7RNKisd0Gg9DpQ6EI2A0BRRULuPcHjyrHPtdno1y5MjmxjFZDmKNNpX4P-SmSpfcwmOHwIYg2LYKu-A7elCojvg4xQep27-7cJ86q2TscqwofXeR5xQOK7AVpNKk6i4Iwx-OGuA-woraEl0Wa6PyAnTRvG9uwfKCVzYZ37yJNKfyncQI7SYjrWZhpatNUk-LtHqELKzGmAxRAD-7gKEKCkt1jMLs5vW7cbF_tcdii7YA6mEci6WdQ"/>
+</td>
+<td class="p-table-cell-padding font-title-sm text-primary">Ishaan Gupta</td>
+<td class="p-table-cell-padding font-data-mono text-on-surface-variant">ADM-2023-003</td>
+<td class="p-table-cell-padding text-on-surface">Data Science</td>
+<td class="p-table-cell-padding text-on-surface">Weekend</td>
+<td class="p-table-cell-padding">
+<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-caps text-label-caps">Paid</span>
+</td>
+<td class="p-table-cell-padding text-on-surface-variant">15 Oct 2023</td>
+<td class="p-table-cell-padding text-right space-x-1">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="border-b border-outline-variant hover:bg-surface-bright transition-colors group">
+<td class="p-table-cell-padding text-center">
+<img class="w-8 h-8 rounded-full inline-block object-cover bg-surface-variant" data-alt="A small generic avatar profile photo for a student named Sneha Rao. A clear, professional headshot on a neutral background, suitable for a school administration system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn1aG7hOKayUOD0fkew1GlJokSvj-Mv8a1ShDO2vn8n174Zz3pYQNrh_CQInRddRz6m1_8k9s4fbkCpeH_rHGp8r9rCPbSL68tNvYVbqIs0jV5QbWK5nqV-etLWNZEUpmjxUgvteCQjfaWsmFIwqr1InfsJVayTpG9n932lo_6I-828ozRGWJIX_fh2jq_0dfpVj2jzBco6U1xdBV010wSY2heKce4LmzZ1xdIoc6ZSazUaQlEapTmqQ"/>
+</td>
+<td class="p-table-cell-padding font-title-sm text-primary">Sneha Rao</td>
+<td class="p-table-cell-padding font-data-mono text-on-surface-variant">ADM-2023-004</td>
+<td class="p-table-cell-padding text-on-surface">Tally Prime</td>
+<td class="p-table-cell-padding text-on-surface">Morning (11 AM)</td>
+<td class="p-table-cell-padding">
+<span class="px-2 py-0.5 rounded-full bg-red-100 text-red-800 font-label-caps text-label-caps">Overdue</span>
+</td>
+<td class="p-table-cell-padding text-on-surface-variant">18 Oct 2023</td>
+<td class="p-table-cell-padding text-right space-x-1">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="border-b border-outline-variant hover:bg-surface-bright transition-colors group">
+<td class="p-table-cell-padding text-center">
+<img class="w-8 h-8 rounded-full inline-block object-cover bg-surface-variant" data-alt="A small generic avatar profile photo for a student named Vihaan Reddy. A clear, professional headshot on a neutral background, suitable for a school administration system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfgFleiz-pUm-9VeRwnJbEyHIqPtuhN5kVuaMhFKaKZ8RanbsVIoAgX2tuqnhCJmBWYDaEDRz_LQzDXWIic4cvtxTQbg-CKEIB7sWcyJU97JDgZMhrdO5MWkI6GxN2pyXGfMbw3BO28E6TttpJMjUF1S5LEUTgjRlSZUqv_gSu5FXE6qJkeiViiWEQREFbC-88-3DGCSw7lOmnym8o-xVxacA7itBehXT57lRxOvZHIovXKwskXtK2ig"/>
+</td>
+<td class="p-table-cell-padding font-title-sm text-primary">Vihaan Reddy</td>
+<td class="p-table-cell-padding font-data-mono text-on-surface-variant">ADM-2023-005</td>
+<td class="p-table-cell-padding text-on-surface">Web Development</td>
+<td class="p-table-cell-padding text-on-surface">Evening (6 PM)</td>
+<td class="p-table-cell-padding">
+<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-caps text-label-caps">Paid</span>
+</td>
+<td class="p-table-cell-padding text-on-surface-variant">20 Oct 2023</td>
+<td class="p-table-cell-padding text-right space-x-1">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+</td>
+</tr>
+<!-- Row 6 -->
+<tr class="border-b border-outline-variant hover:bg-surface-bright transition-colors group">
+<td class="p-table-cell-padding text-center">
+<img class="w-8 h-8 rounded-full inline-block object-cover bg-surface-variant" data-alt="A small generic avatar profile photo for a student named Diya Patel. A clear, professional headshot on a neutral background, suitable for a school administration system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA5fGQSjbCxSO5sLRscZSWvvTAxscOsf9AMdqpZ2NxChMxRtMc4tGlU64rlpEHwfpzQ50qi_rg6Mjj6OJNI4VJrRzmDtcccLmJ0HSKFvyxh8aui8WK-5UpDUKpb8GIo5faHG7AH0d59KnzhOyrybyULd5vrT_H2N4lGfgYyt4raW6LK94QZcA4XLgRO0Sc3kt39Hcns6al93Xh31wOidwsv2mgFtm07FWuWswpL_64RDb0CvJT_PEgPg"/>
+</td>
+<td class="p-table-cell-padding font-title-sm text-primary">Diya Patel</td>
+<td class="p-table-cell-padding font-data-mono text-on-surface-variant">ADM-2023-006</td>
+<td class="p-table-cell-padding text-on-surface">Digital Marketing</td>
+<td class="p-table-cell-padding text-on-surface">Morning (9 AM)</td>
+<td class="p-table-cell-padding">
+<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-label-caps text-label-caps">Pending</span>
+</td>
+<td class="p-table-cell-padding text-on-surface-variant">22 Oct 2023</td>
+<td class="p-table-cell-padding text-right space-x-1">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+</td>
+</tr>
+<!-- Row 7 -->
+<tr class="hover:bg-surface-bright transition-colors group">
+<td class="p-table-cell-padding text-center">
+<img class="w-8 h-8 rounded-full inline-block object-cover bg-surface-variant" data-alt="A small generic avatar profile photo for a student named Arjun Nair. A clear, professional headshot on a neutral background, suitable for a school administration system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2GK9Er8pAhLou8xUoVSLnX98r6vcBynhVaeG87w69Y38pi0LoqyZlRqLFDlv5JmBWuGrREdQchSpA7zfD9aDpF9vPdX55k5z1qEyuVENZECFtMlh0DeOFJNBMgrUpcKgRXL1S-a2DfA1g_2kkxnpYzfFhPVHw-ZAYhB2y4_z9OtII37rcHH6x4uNpi0IVgsESEkWv0DN5V5z7UGBY1ATPqJ-XFi5x9Fy04KdCYef2tgJl99NoZrCUxg"/>
+</td>
+<td class="p-table-cell-padding font-title-sm text-primary">Arjun Nair</td>
+<td class="p-table-cell-padding font-data-mono text-on-surface-variant">ADM-2023-007</td>
+<td class="p-table-cell-padding text-on-surface">Tally Prime</td>
+<td class="p-table-cell-padding text-on-surface">Weekend</td>
+<td class="p-table-cell-padding">
+<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-label-caps text-label-caps">Paid</span>
+</td>
+<td class="p-table-cell-padding text-on-surface-variant">25 Oct 2023</td>
+<td class="p-table-cell-padding text-right space-x-1">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">visibility</span></button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1"><span class="material-symbols-outlined text-[18px]">edit</span></button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="px-4 py-3 border-t border-outline-variant flex items-center justify-between bg-surface-container-lowest rounded-b-lg">
+<div class="font-body-sm text-on-surface-variant">
+                            Showing <span class="font-medium text-on-surface">1</span> to <span class="font-medium text-on-surface">7</span> of <span class="font-medium text-on-surface">42</span> results
+                        </div>
+<div class="flex gap-1">
+<button class="px-3 py-1 border border-outline-variant rounded text-on-surface-variant hover:bg-surface-container-low disabled:opacity-50 font-body-sm flex items-center" disabled="">
+<span class="material-symbols-outlined text-[18px] mr-1">chevron_left</span> Prev
+                            </button>
+<button class="px-3 py-1 border border-primary bg-primary-container text-on-primary rounded font-body-sm">1</button>
+<button class="px-3 py-1 border border-outline-variant rounded text-on-surface hover:bg-surface-container-low font-body-sm">2</button>
+<button class="px-3 py-1 border border-outline-variant rounded text-on-surface hover:bg-surface-container-low font-body-sm">3</button>
+<button class="px-3 py-1 border border-outline-variant rounded text-on-surface hover:bg-surface-container-low font-body-sm flex items-center">
+                                Next <span class="material-symbols-outlined text-[18px] ml-1">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
